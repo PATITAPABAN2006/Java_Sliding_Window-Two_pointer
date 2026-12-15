@@ -4,13 +4,13 @@ class Contains_duplicates_II{
     public static boolean containsNearByDuplicates(int []nums,int k){
         HashSet<Integer> s=new HashSet<>();
         int l=0;
-        int r=k;/*consider this input when arrray will be [1] , k=1 & [99,99] k=2,
+        int r=Math.max(k,nums.length-1);/*consider this input when arrray will be [1] , k=1 & [99,99] k=2,
         it will cause ArrayIndexOutOfBound error thats why keeping it min(k,nums.length-1) 
         is considered as safe which will consider k length maximum upto nums.length-1 not beyond that 
         */
        //Time complexity:O(N)
        //Space complexity:O(min(k,n))
-        Space complexity(O(min(k,n)))
+        
 
         for(int i=l;i<=k;i++){
             if(!s.contains(nums[i])){
